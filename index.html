@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Professional Photographer Portfolio. Capturing moments with stunning clarity and creativity. Specializing in portraits, landscapes, and event photography.">
+    <meta name="keywords"
+        content="photographer, portfolio, photography, portraits, landscapes, events, professional photographer">
+    <meta name="author" content=" Twin">
+    <title>kheang | Professional Photographer</title>
+
+    <!-- Preload fonts to improve performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Structured Data (JSON-LD) for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Twin",
+      "jobTitle": "Professional Photographer",
+      "url": "https://www.alexmorganphotography.com",
+      "image": "https://images.unsplash.com/photo-1554046920-90dcac824afb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "sameAs": [
+        "https://instagram.com/alexmorganphoto",
+        "https://twitter.com/alexmorganphoto"
+      ],
+      "description": "Professional Photographer specializing in portraits, landscapes, and event photography."
+    }
+    </script>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">Twin<span class="accent">.</span></a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#work">Work</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact" class="btn-primary-sm">Let's Talk</a></li>
+                </ul>
+            </nav>
+            <!-- Mobile Menu Toggle -->
+            <button class="hamburger" aria-label="Toggle Navigation">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-bg">
+                <!-- Using a visually lightweight pattern or subtle gradient via CSS -->
+            </div>
+            <div class="container hero-content">
+                <p class="subtitle animate-up">Lens & Light</p>
+                <h1 class="animate-up delay-1">Capturing the <span class="text-blue">Extraordinary</span> in the
+                    Everyday.</h1>
+                <p class="hero-desc animate-up delay-2">Professional photography that tells your unique story. From
+                    breathtaking landscapes to intimate portraits.</p>
+                <div class="hero-actions animate-up delay-3">
+                    <a href="#work" class="btn-primary">View Portfolio</a>
+                    <a href="#contact" class="btn-secondary">Contact Me</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Gallery Section -->
+        <section id="work" class="portfolio section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Selected <span class="text-blue">Work</span></h2>
+                    <p>A curated collection of my latest photography projects.</p>
+                </div>
+
+                <div class="gallery-grid">
+                    <!-- Gallery Items -->
+                    <div class="gallery-item lazy-container">
+                        <img data-src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                            alt="Camera lens focusing on a subject" class="lazy-load">
+                        <div class="overlay">
+                            <h3>Gear & Tech</h3>
+                            <p>Studio Shots</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item lazy-container">
+                        <img data-src="https://static.wixstatic.com/media/11062b_da68af68fb7e467b975e2af5de6e9a81~mv2.jpg/v1/fill/w_640,h_428,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_da68af68fb7e467b975e2af5de6e9a81~mv2.jpg"
+                            alt="Professional camera set up on a gimbal" class="lazy-load">
+                        <div class="overlay">
+                            <h3>Cinematic Gimbal</h3>
+                            <p>Video Production</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item lazy-container">
+                        <img data-src="https://images.unsplash.com/photo-1502982899975-893c9cf39028?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                            alt="Close up of a camera body" class="lazy-load">
+                        <div class="overlay">
+                            <h3>The Details</h3>
+                            <p>Macro Photography</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item lazy-container">
+                        <img data-src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                            alt="Photographer holding a camera in a forest setting" class="lazy-load">
+                        <div class="overlay">
+                            <h3>Into the Wild</h3>
+                            <p>Nature & Landscape</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item lazy-container">
+                        <img data-src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                            alt="Photography studio session" class="lazy-load">
+                        <div class="overlay">
+                            <h3>Studio Life</h3>
+                            <p>Portrait Sessions</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item lazy-container">
+                        <img data-src="https://images.unsplash.com/photo-1520390138845-fd2d229dd553?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                            alt="Close up lens shot" class="lazy-load">
+                        <div class="overlay">
+                            <h3>Optics</h3>
+                            <p>Artistic Abstracts</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="view-more-container">
+                    <a href="#" class="btn-outline">Load More Projects</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section bg-light">
+            <div class="container about-flex">
+                <div class="about-text">
+                    <h2>Hello, I'm <span class="text-blue">Twin</span></h2>
+                    <p class="strong-text">I believe every photo has a story to tell. I'm here to translate your moments
+                        into visual poetry.</p>
+                    <p>With over 10 years of experience behind the lens, I've developed a keen eye for lighting,
+                        composition, and emotion. My approach is candid and natural, combining technical expertise with
+                        an artistic vision to deliver images that are both authentic and stunning.</p>
+                    <ul class="stats">
+                        <li><strong>500+</strong> <br> Projects</li>
+                        <li><strong>10</strong> <br> Years Exp.</li>
+                        <li><strong>15</strong> <br> Awards</li>
+                    </ul>
+                </div>
+                <div class="about-image lazy-container">
+                    <img data-src="https://static.wixstatic.com/media/9f6abc_29c2bc0d193545eb90c162ad96d23a7e~mv2.png/v1/crop/x_1,y_0,w_924,h_1108/fill/w_924,h_1108,al_c,q_90,enc_avif,quality_auto/9f6abc_29c2bc0d193545eb90c162ad96d23a7e~mv2.png"
+                        alt="Alex Morgan Photographer portrait" class="lazy-load img-rounded">
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA / Contact Section -->
+        <section id="contact" class="contact section">
+            <div class="container contact-content">
+                <h2>Ready to create something <span class="text-blue">amazing?</span></h2>
+                <p>Let's discuss your next project, portrait session, or event. I am currently available for freelance
+                    opportunities worldwide.</p>
+                <form class="contact-form"
+                    onsubmit="event.preventDefault(); alert('Message feature demo: Message sent successfully!');">
+                    <div class="form-group">
+                        <label for="name" class="visually-hidden">Name</label>
+                        <input type="text" id="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email" class="visually-hidden">Email</label>
+                        <input type="email" id="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message" class="visually-hidden">Message</label>
+                        <textarea id="message" rows="4" placeholder="How can I help you?" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary w-100">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h3>Twin<span class="text-blue">.</span></h3>
+                <p>Capturing light, emotion, and stories since 2016.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#work">Portfolio</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4>Follow</h4>
+                <div class="social-icons">
+                    <!-- SVG Icons for social media -->
+                    <a href="#" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2"
+                            fill="none" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Twitter">
+                        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2"
+                            fill="none" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z">
+                            </path>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2"
+                            fill="none" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                            </path>
+                            <rect x="2" y="9" width="4" height="12"></rect>
+                            <circle cx="4" cy="4" r="2"></circle>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>&copy; 2026 Twin Photography. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Link to JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
